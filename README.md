@@ -27,6 +27,7 @@ Operations production lead by night, building toward AI engineering. Self-taught
 | [Analyst Operating Manual](https://github.com/Spendry/analyst-operating-manual) | An operating manual for learning the analyst job by doing it |
 | [Pendry Sort](https://github.com/Spendry/pendry-sort) | Twelve sorting algorithms from first principles, benchmarked |
 | [The Temporal Generator Machine](https://github.com/Spendry/temporal-generator-machine) | A processor that computes control, arithmetic and addressing from time instead of fetching instructions |
+| [Janus](https://github.com/Spendry/janus) | An architecture that commits to a law when the stream holds still, taken to DRC/LVS-clean layout on sky130 |
 | PoE Market Pipeline | API to Postgres to FastAPI to Power BI (repo coming soon) |
 | [Ensemble Spread Is Not Posterior Uncertainty](https://github.com/Spendry/ensemble-spread) | A width-invariance test on deep-ensemble uncertainty, bridging two papers |
 | [The Coupling Clip](https://github.com/Spendry/coupling-clip) | Why better evidence rarely changes a mind: a framework and its plain-language companion |

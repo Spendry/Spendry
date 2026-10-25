@@ -14,7 +14,7 @@ Operations production lead by night, building toward AI engineering. Self-taught
 - **Guided AI development:** guided AI project development and iteration to develop, stress-test, and formalize original ideas
 - **Digital hardware:** RTL design in Verilog, synthesis and physical design through OpenLane on the sky130 open PDK - DRC/LVS-clean layouts with measured area, timing and power
 
-**Stack:** Python · NumPy · JavaScript · SQL · C · Verilog · Yosys · OpenLane · Power BI · DAX · PostgreSQL · Node.js · Ubuntu · Cloudflare · Git
+**Stack:** Python · NumPy · JavaScript · SQL · C · CUDA · Verilog · Yosys · OpenLane · Power BI · DAX · PostgreSQL · Node.js · Ubuntu · Cloudflare · Git
 
 **A few things I've built**
 | Project | One line |
@@ -25,6 +25,7 @@ Operations production lead by night, building toward AI engineering. Self-taught
 | [Pendry Sort](https://github.com/Spendry/pendry-sort) | Twelve sorting algorithms from first principles, benchmarked |
 | [The Temporal Generator Machine](https://github.com/Spendry/temporal-generator-machine) | A processor that computes control, arithmetic and addressing from time instead of fetching instructions |
 | [Janus](https://github.com/Spendry/janus) | An architecture that commits to a law when the stream holds still, taken to DRC/LVS-clean layout on sky130 |
+| [Vesta GPU](https://github.com/Spendry/vesta-gpu) | A small language whose compiler runs GPT-2 as one CUDA kernel per step, faster than torch.compile |
 | PoE Market Pipeline | API to Postgres to FastAPI to Power BI (repo coming soon) |
 | [Ensemble Spread Is Not Posterior Uncertainty](https://github.com/Spendry/ensemble-spread) | A width-invariance test on deep-ensemble uncertainty, bridging two papers |
 | [The Coupling Clip](https://github.com/Spendry/coupling-clip) | Why better evidence rarely changes a mind: a framework and its plain-language companion |

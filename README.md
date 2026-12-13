@@ -7,7 +7,7 @@ Operations production lead by night, building toward research engineering in AI.
 **Start here:** my [portfolio index](https://github.com/Spendry/portfolio)
 
 **Selected work**
-- [Vesta GPU](https://github.com/Spendry/vesta-gpu): a small language whose compiler runs a GPT-2 small decode step as one CUDA kernel. 1,278 tokens/s at batch 1 on an RTX 5070, 1.25x `torch.compile` with CUDA graphs; at batch 8, plain CUDA graphs are still faster.
+- [Vesta GPU](https://github.com/Spendry/vesta-gpu): a small language whose compiler runs a GPT-2 small decode step as one CUDA kernel. 1,342 tokens/s at batch 1 on an RTX 5070, 1.31x `torch.compile` with CUDA graphs; at batch 8, plain CUDA graphs are still faster.
 - [Ensemble Spread Is Not Posterior Uncertainty](https://github.com/Spendry/ensemble-spread): on a synthetic task, deep-ensemble spread falls 7.7x as width grows 32x, while the correct Bayesian posterior holds flat.
 - [The Temporal Generator Machine](https://github.com/Spendry/temporal-generator-machine): a processor that computes control, arithmetic and addressing from time instead of fetching instructions. About 46x an AVX-512 core's multiply-accumulate throughput per transistor, a simulator figure against a chosen baseline; the one measured ratio is 2.52x in lane area, from synthesis.
 - [Janus](https://github.com/Spendry/janus): an architecture that commits to a law when the stream holds still, taken to DRC/LVS-clean layout on sky130. The second version's cell is 45% smaller and 11% faster than the first's: 1,250 cells at 111 MHz.

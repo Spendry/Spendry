@@ -31,7 +31,7 @@ Operations production lead by night, building toward research engineering in AI.
 **More projects**
 | Project | One line |
 |---|---|
-| [Pendry Sort](https://github.com/Spendry/pendry-sort) | Twelve sorting algorithms from first principles, benchmarked |
+| [Pendry Sort](https://github.com/Spendry/pendry-sort) | Eight sorting algorithms from first principles, benchmarked against four standard sorts |
 | [Job Postings Dashboard](https://github.com/Spendry/job-postings-dashboard) | Power BI analysis of 478K tech job postings from 2024 |
 | [Generative Research Methods](https://github.com/Spendry/generative-research-methods) | A framework-engineering curriculum, published with its practice manual |
 | [The Coupling Clip](https://github.com/Spendry/coupling-clip) | Why better evidence rarely changes a mind: a framework and its plain-language companion |
